@@ -2,7 +2,7 @@
 Add a target whose alts you wish to find. Enter player's nickname into the field.
 
 #### Step 2
-Review (or modify) "Search" tab parameters along with the |cFF00FFFFhelp|r on that tab.
+Review (or modify) "Search" tab parameters along with the [[help|Search-tab-instructions]] on that tab.
 
 #### Step 3
 Wait. For how long? Until the target logs off several times to switch alts.
