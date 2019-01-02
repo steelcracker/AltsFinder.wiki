@@ -16,7 +16,7 @@ Think of which zone is the most popular to bind hearthstone to in the current ex
 Maybe some major faction city. Your first bet is to choose the zone the target logs in to.
 
 ### Step 2: Decide on the number of queries
-Scan cycle duration should be less than the target's relogin time (see |cFF00FFFFsettings|r for more
+Scan cycle duration should be less than the target's relogin time (see [[settings|Settings-tab-instructions]] for more
 info). Relogin for HDDs takes half a minute, so 6-7 queries will have time to process.
 Relogin for SSDs is faster - like 10-15 secs, and that's a window for only 2-3 queries.
 If you've found at least one alt of a target, you can measure the target's relogin duration
