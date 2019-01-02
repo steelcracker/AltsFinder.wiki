@@ -26,4 +26,4 @@ If you've found at least one alt of a target, you can measure the target's relog
 Probably you will have to rotate races periodically, especially if you've decided on a small number of queries.
 
 ### Not working?
-Go to [[step 1|internal-ref]] and try choosing some other zone, they're to be rotated too.
+Go to [[step 1|Search-tab-instructions#step-1-choose-the-zone-parameter]] and try choosing some other zone, they're to be rotated too.
