@@ -6,6 +6,8 @@ again (now they should include target's alt). Then two scan's (referred to as "b
 and "after" scans) results are compared and any newly logged in players are added to
 the targets' stats database.
 
+![AltsFinder options - Targets tab](https://media.forgecdn.net/attachments/243/583/altsfinder-targets.png)
+
 ### Step 1: Add target
 Add a target whose alts you wish to find. Enter player's nickname into the field.
 
